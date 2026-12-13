@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+
+# Persistent browser session (contains LinkedIn cookies!)
+browser_profile/
+
+# Generated outputs & local database
+output/*.db
+output/*.db-journal
+output/*.db-wal
+output/*.db-shm
+output/*.xlsx
+output/*.tmp.xlsx
+
+# Personal resume files
+input/*.pdf
+input/*.docx
+input/*.doc
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/

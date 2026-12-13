@@ -1,0 +1,144 @@
+{
+  "my_profile": {
+    "name": "Pavan",
+    "current_role_summary": "AI & Full Stack Engineer specializing in LLM agents, Microsoft Copilot Studio / Power Platform, and React/TypeScript applications",
+    "top_skills": [
+      "Python",
+      "AI Agents",
+      "LangGraph",
+      "LangChain",
+      "RAG",
+      "Copilot Studio",
+      "Power Platform",
+      "Power Automate",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Azure",
+      "REST APIs"
+    ],
+    "resume_path": "input/resume.pdf"
+  },
+  "target_roles": [
+    {
+      "title": "AI Agent Developer",
+      "required_keywords": [
+        "ai agent",
+        "agents",
+        "agentic",
+        "langgraph",
+        "langchain",
+        "autogen",
+        "crewai",
+        "llm",
+        "python"
+      ],
+      "preferred_keywords": [
+        "rag",
+        "openai",
+        "azure ai",
+        "prompt engineering",
+        "mcp",
+        "tool calling",
+        "fastapi"
+      ]
+    },
+    {
+      "title": "AI Engineer",
+      "required_keywords": [
+        "ai engineer",
+        "machine learning",
+        "generative ai",
+        "genai",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "preferred_keywords": [
+        "pytorch",
+        "transformers",
+        "vector database",
+        "azure",
+        "aws",
+        "mlops",
+        "nlp"
+      ]
+    },
+    {
+      "title": "Copilot Studio / Power Platform Developer",
+      "required_keywords": [
+        "copilot studio",
+        "power platform",
+        "power automate",
+        "power apps",
+        "microsoft copilot",
+        "dataverse"
+      ],
+      "preferred_keywords": [
+        "azure",
+        "dynamics 365",
+        "sharepoint",
+        "bot framework",
+        "power bi",
+        "m365"
+      ]
+    },
+    {
+      "title": "Full Stack React Developer",
+      "required_keywords": [
+        "react",
+        "typescript",
+        "javascript",
+        "full stack",
+        "frontend",
+        "node.js"
+      ],
+      "preferred_keywords": [
+        "next.js",
+        "python",
+        "fastapi",
+        "graphql",
+        "tailwind",
+        "postgresql",
+        "docker"
+      ]
+    }
+  ],
+  "preferred_locations": [
+    "Hyderabad",
+    "Bengaluru",
+    "Bangalore",
+    "Remote",
+    "India"
+  ],
+  "email_templates": {
+    "IT Employee": {
+      "subject": "Quick hello & {matched_role} opportunities at {company}",
+      "body": "Hi {first_name},\n\nHope you're doing well! We're connected on LinkedIn, and I've been following the technology work happening at {company}.\n\nI'm currently exploring {matched_role} roles ({my_summary}). Given our shared focus in {shared_skills}, I wanted to ask if your team has any relevant openings or if you'd be open to referring me.\n\nHappy to share a short summary or jump on a quick 10-minute chat whenever convenient. Thanks either way!\n\nBest,\n{my_name}"
+    },
+    "Non-IT Employee": {
+      "subject": "{matched_role} candidate (LinkedIn connection) — {my_name}",
+      "body": "Hi {first_name},\n\nHope you're doing well! We're connected on LinkedIn, and I noticed your work at {company}.\n\nI'm currently exploring {matched_role} roles ({my_summary}, key skills: {shared_skills}). If {company} has any active engineering/AI openings or if you could point me toward the hiring/recruiting team, I'd really appreciate it!\n\nBest regards,\n{my_name}"
+    },
+    "IC / Engineer": {
+      "subject": "Quick hello & {matched_role} opportunities at {company}",
+      "body": "Hi {first_name},\n\nHope you're doing well! We're connected on LinkedIn, and I've been following the engineering work happening at {company}.\n\nI'm currently exploring {matched_role} roles ({my_summary}). Given our shared background in {shared_skills}, I wanted to ask if your team has any relevant openings or if you'd be open to referring me.\n\nHappy to share a short summary or jump on a quick 10-minute chat whenever convenient. Thanks either way!\n\nBest,\n{my_name}"
+    },
+    "Engineering Manager": {
+      "subject": "Exploring {matched_role} roles on your team at {company}",
+      "body": "Hi {first_name},\n\nHope you're having a great week! We're connected on LinkedIn, and I noticed your leadership work at {company}.\n\nI'm reaching out because I'm actively looking for {matched_role} opportunities — I bring hands-on experience as a {my_summary}, with overlap in {shared_skills}.\n\nIf you're hiring or anticipate upcoming headcount on your team, I'd be grateful for a quick chat or consideration for a referral.\n\nThanks for your time,\n{my_name}"
+    },
+    "Recruiter / HR": {
+      "subject": "{matched_role} candidate (LinkedIn connection) — {my_name}",
+      "body": "Hi {first_name},\n\nHope you're doing well! We're connected on LinkedIn, and I noticed you recruit for {company}.\n\nI'm currently exploring {matched_role} roles and have experience as a {my_summary} (key skills: {shared_skills}). If {company} has any active or upcoming requisitions that align, I would love to share my profile and apply.\n\nThank you for your time!\n\nBest regards,\n{my_name}"
+    },
+    "Leadership": {
+      "subject": "Connecting regarding {matched_role} opportunities at {company}",
+      "body": "Hi {first_name},\n\nHope you're doing well! We're connected on LinkedIn, and I really respect what your team is building at {company}.\n\nI'm currently exploring {matched_role} roles ({my_summary}, with focus on {shared_skills}). If there are any relevant openings in your organization, I'd appreciate being pointed to the right hiring manager or referral link.\n\nWarm regards,\n{my_name}"
+    },
+    "Other": {
+      "subject": "Quick check-in & {matched_role} roles at {company}",
+      "body": "Hi {first_name},\n\nHope you're doing well! Since we're connected on LinkedIn, I wanted to reach out briefly.\n\nI'm currently exploring {matched_role} opportunities ({my_summary}) and saw your work at {company}. If you happen to know of any relevant openings or the right person on the engineering/hiring side, I'd really appreciate a referral or pointer.\n\nBest regards,\n{my_name}"
+    }
+  }
+}
